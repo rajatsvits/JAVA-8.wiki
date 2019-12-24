@@ -1,5 +1,6 @@
 Welcome to the Rajat Java 8 wiki Home!
 
+    1. Previously Before Java 8 the only tool we had to process data was collection framework and in JAVA 8 we changed the whole collection framework
 ### Important 
 <br>[[Application Architecture ]]
 <br>[[1. Previous Version]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
