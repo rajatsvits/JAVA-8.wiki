@@ -4,13 +4,14 @@ Welcome to the Rajat Java 8 wiki Home!
     2. The runnable interface has been introduced in java 1 
     3. The notion of anonymous class has been introduced in java 1 to enable one to pass logic/code as a parameter. It is used in many instances and especially in graphical instances as all the call-back in the swing are returned using the instance of anonymous classes.
     4. Lambda expression is just an instance that carries code and that will enable us to passcode parameter in a more simple way than the instance os an anonymous class.
+    5. Methods references are alternate ways of a writing lambda expression.
 ### Important 
 <br>[[Course Overview]]
 <br>[[1. Basic]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
 
 ### Module 1
 <br>[[1. M1 Overview]]<br>[[2. Lamda Expression]]<br>[[3. Code in Lamda expression]]<br>[[4. Remarks]]
-<br>[[5. Methods references]]<br>[[6. Difference between Angular and ES2015 module]]
+<br>[[5. Methods references]]<br>[[6. Creating new API]]
 
 ### Module 4</summary>
 <br>[[M4 Overview]]<br>[[8. Component]]<br>[[9. Creating the component class]]<br>[[10. Defining a Metadata]]
