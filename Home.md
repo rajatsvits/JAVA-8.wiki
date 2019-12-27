@@ -3,10 +3,10 @@ Welcome to the Rajat Java 8 wiki Home!
     1. Previously Before Java 8 the only tool we had to process data was collection framework and in JAVA 8 we changed the whole collection framework
 ### Important 
 <br>[[Application Architecture ]]
-<br>[[1. ]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
+<br>[[1. Basic]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
 
-### Module 1-3
-<br>[[1. Boiler Plate File]]<br>[[2. Version]]<br>[[3. Advantages]]<br>[[4. File in ES2015 and import to angular]]
+### Module 1
+<br>[[1. M1 Overview]]<br>[[2. Lamda Expression]]<br>[[3. Advantages]]<br>[[4. File in ES2015 and import to angular]]
 <br>[[5. Angular Module]]
 <br>[[6. Difference between Angular and ES2015 module]]
 
