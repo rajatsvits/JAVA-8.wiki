@@ -1,10 +1,5 @@
 Welcome to the Rajat Java 8 wiki Home!
 
-    1. Previously Before Java 8 the only tool we had to process data was collection framework and in JAVA 8 we changed the whole collection framework
-    2. The runnable interface has been introduced in java 1 
-    3. The notion of anonymous class has been introduced in java 1 to enable one to pass logic/code as a parameter. It is used in many instances and especially in graphical instances as all the call-back in the swing are returned using the instance of anonymous classes.
-    4. Lambda expression is just an instance that carries code and that will enable us to passcode parameter in a more simple way than the instance os an anonymous class.
-    5. Methods references are alternate ways of a writing lambda expression.
 ### Important 
 <br>[[Course Overview]]
 <br>[[1. Basic]]<br>[[2. Version wise availability]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
