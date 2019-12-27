@@ -10,7 +10,7 @@ Welcome to the Rajat Java 8 wiki Home!
 
 ### Module 1
 <br>[[1. M1 Overview]]<br>[[2. Lamda Expression]]<br>[[3. Code in Lamda expression]]<br>[[4. Remarks]]
-<br>[[5. Angular Module]]<br>[[6. Difference between Angular and ES2015 module]]
+<br>[[5. Methods references]]<br>[[6. Difference between Angular and ES2015 module]]
 
 ### Module 4</summary>
 <br>[[M4 Overview]]<br>[[8. Component]]<br>[[9. Creating the component class]]<br>[[10. Defining a Metadata]]
