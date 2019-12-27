@@ -7,7 +7,7 @@ Welcome to the Rajat Java 8 wiki Home!
     5. Methods references are alternate ways of a writing lambda expression.
 ### Important 
 <br>[[Course Overview]]
-<br>[[1. Basic]]<br>[[2. Definitions]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
+<br>[[1. Basic]]<br>[[2. Version wise availability]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
 
 ### Module 1
 <br>[[1. M1 Overview]]<br>[[2. Lamda Expression]]<br>[[3. Code in Lamda expression]]<br>[[4. Remarks]]
