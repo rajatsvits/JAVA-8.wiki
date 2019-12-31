@@ -6,12 +6,15 @@ Welcome to the Rajat Java 8 wiki Home!
 
 ### Module 1
 <br>[[1. M1 Overview]]<br>[[2. Lamda Expression]]<br>[[3. Code in Lamda expression]]<br>[[4. Remarks]]
-<br>[[5. Methods references]]<br>[[6. Creating new API]]<br>[[7. Live Coding]]<br>[[8. Component]]<br>[[9. Creating the component class]]<br>[[10. Defining a Metadata]]
+<br>[[5. Methods references]]<br>[[6. Creating new API]]<br>[[7. Live Coding]]
+
+### Module 2
+<br>[[8. M2 Overview]]<br>[[9. Functional Interface]]<br>[[10. Categories]]
 <br>[[11. Importing what we need]]<br>[[12. Bootstrapping Our App Component]]
 <br>[[13. SPA(Single Page application)]]<br>[[14. Bootstrapping our Component]]<br>[[15. Checklist and Summary]]
 
 
-### Module 9</summary>
+
 <br>[[1. Retrieving data using http]]<br>[[2. Observables and reactive extensions]]<br>[[3. Promise vs Observable]]
 <br>[[4. Advantages]]<br>[[5. Sending HTTP request]]
 <br>[[6. Sending An Http response]]<br>[[7. Advantages]]
