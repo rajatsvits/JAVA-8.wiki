@@ -2,7 +2,7 @@ Welcome to the Rajat Java 8 wiki Home!
 
 ### Important 
 <br>[[Course Overview]]
-<br>[[1. Basic]]<br>[[2. Version wise availability]]<br>[[3. External and Internal Loops]]<br>[[4. Comparator Interface]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
+<br>[[1. Basic]]<br>[[2. Version wise availability]]<br>[[3. External and Internal Loops]]<br>[[4. Comparator Interface]]<br>[[5. Must Know]]<br>[[3. References]]<br>[[4. Must Learn]]<br>[[5. Ng Build test deployment]]
 
 ### Module 1
 <br>[[1. M1 Overview]]<br>[[2. Lamda Expression]]<br>[[3. Code in Lamda expression]]<br>[[4. Remarks]]
