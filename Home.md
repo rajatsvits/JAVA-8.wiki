@@ -6,10 +6,7 @@ Welcome to the Rajat Java 8 wiki Home!
 
 ### Module 1
 <br>[[1. M1 Overview]]<br>[[2. Lamda Expression]]<br>[[3. Code in Lamda expression]]<br>[[4. Remarks]]
-<br>[[5. Methods references]]<br>[[6. Creating new API]]
-
-### Module 4</summary>
-<br>[[M4 Overview]]<br>[[8. Component]]<br>[[9. Creating the component class]]<br>[[10. Defining a Metadata]]
+<br>[[5. Methods references]]<br>[[6. Creating new API]]<br>[[7. Live Coding]]<br>[[8. Component]]<br>[[9. Creating the component class]]<br>[[10. Defining a Metadata]]
 <br>[[11. Importing what we need]]<br>[[12. Bootstrapping Our App Component]]
 <br>[[13. SPA(Single Page application)]]<br>[[14. Bootstrapping our Component]]<br>[[15. Checklist and Summary]]
 
