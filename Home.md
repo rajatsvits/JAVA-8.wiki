@@ -10,7 +10,9 @@ Welcome to the Rajat Java 8 wiki Home!
 
 ### Module 2
 <br>[[8. M2 Overview]]<br>[[9. Functional Interface]]<br>[[10. Under the hood]]<br>[[11. Categories]]<br>[[12. Live Coding]]
-<br>[[13. SPA(Single Page application)]]<br>[[14. Bootstrapping our Component]]<br>[[15. Checklist and Summary]]
+
+### Module 3
+<br>[[13. M3 Overview]]<br>[[14. Bootstrapping our Component]]<br>[[15. Checklist and Summary]]
 
 
 
