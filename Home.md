@@ -12,7 +12,7 @@ Welcome to the Rajat Java 8 wiki Home!
 <br>[[8. M2 Overview]]<br>[[9. Functional Interface]]<br>[[10. Under the hood]]<br>[[11. Categories]]<br>[[12. Live Coding]]
 
 ### Module 3 : Data Processing Using Lambda and Collection Framework
-<br>[[13. M3 Overview]]<br>[[14. Bootstrapping our Component]]<br>[[15. Checklist and Summary]]
+<br>[[13. M3 Overview]]<br>[[14. Methods]]<br>[[15. Patterns]]
 
 
 
