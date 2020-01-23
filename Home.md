@@ -19,8 +19,10 @@ Welcome to the Rajat Java 8 wiki Home!
 
 <details>
 <summary>Generics</summary>
+
 <br>[[1. Must know]]
-### Module 1: Why we need Generics
+
+## Module 1: Why we need Generics
 <br>[[1. Why Generic]]<br>[[2. interface vs inplementation]]<br>[[3. Generic classes and iterface]]<br>[[4. Remarks]]
 <br>[[5. Methods references]]<br>[[6. Creating new API]]<br>[[7. Live Coding]]
 
