@@ -24,6 +24,6 @@ Welcome to the Rajat Java 8 wiki Home!
 <summary>Generics</summary>
 
 ### Module 1: Why we need Generics
-<br>[[1. Why Generic]]<br>[[2. interface vs inplementation]]<br>[[3. Generic classes and iterface]]<br>[[4. Wildcards]]<br>[[6. Raw Types and Compatibility.]]<br>[[7. Erasure]]<br>[[8. Refined Types and Arrays]]<br>[[9. Functional Interface]]<br>[[10. Under the hood]]<br>[[11. Categories]]<br>[[12. Live Coding]]
+<br>[[1. Why Generic]]<br>[[2. interface vs implementation]]<br>[[3. Generic classes and iterface]]<br>[[4. Wildcards]]<br>[[6. Raw Types and Compatibility.]]<br>[[7. Erasure]]<br>[[8. Refined Types and Arrays]]<br>[[9. Functional Interface]]<br>[[10. Under the hood]]<br>[[11. Categories]]<br>[[12. Live Coding]]
 <br>[[13. M3 Overview]]<br>[[14. Methods]]<br>[[15. Patterns]]
 </details>
