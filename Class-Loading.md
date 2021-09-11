@@ -21,5 +21,9 @@ c. Bootstrap class loader BCL: In oracle java VM is written in C.
 JAVA 8 only: 
 Process: The VM will ask ACL to load a class, and ACL delegates and it will delegate the ECL then delegate the BCL.
 Each class loader will check if it's previous loaded the class and if it has it will return the same class it had cache the class. So in this case we only get one instance of the class in the memory. So the class type for the class is essentially a singletons.
+![Delegate classloader](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Delegate%20Find%20the%20hierarchy%20in%20classloader.png)
+...
+...
 
- 
+15. JAVA 11:  Core classes are store not store in rt.jar instead they are modularised. 
+16. Extention classes are gone instead we have platform classes
