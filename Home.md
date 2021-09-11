@@ -33,6 +33,5 @@ Welcome to the Rajat Java 8 wiki Home!
 
 <details>
 <summary>Classloading and reflections</summary>
-<br>[[1. Basic of Class Loading]]<br>[[2. Wrting class loader]]<br>[[3. Side by Side development(Abstract factory)]]<br>[[4. Hot develpment]]<br>[[5. Reflections]]<br>[[6. Building an IOC Containere]]
-</details>
+<br>[[1. Basic of Class Loading]]<br>[[2. Wrting class loader]]<br>[[3. Side by Side development(Abstract factory)]]<br>[[4. Hot develpment]]<br>[[5. Reflections]]<br>[[6. Building an IOC Container]]
 </details>
