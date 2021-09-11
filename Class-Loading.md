@@ -21,20 +21,28 @@ java -cp classes:lib/helper.jar com.Pluralsight.Main
 JAVA 8 only: <br>
 - Process: The VM will ask ACL to load a class, and ACL delegates, and it will delegate the ECL then delegate the BCL.
 - Each class loader will check if it's previously loaded the class and if it has it will return the same class it had cache the class. So in this case we only get one instance of the class in the memory. So the class type for the class is essentially a singleton.
-![Delegate classloader](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Delegate%20Find%20the%20hierarchy%20in%20classloader.png)
-...
-...
+![Delegate classloader](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Basic%20of%20class%20loading/Delegate%20Find%20the%20hierarchy%20in%20classloader.png)
+![](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Basic%20of%20class%20loading/Screenshot%202021-09-11%20at%201.32.34%20PM.png)
+![](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Basic%20of%20class%20loading/Screenshot%202021-09-11%20at%201.40.25%20PM.png)
 
 15. JAVA 11:  Core classes are store not store in rt.jar instead they are modularised. 
 16. Extention classes are gone instead we have platform classes 
 - platform class includes java.complier , java.covar or java.xml.bind package these used be in extension class loader.
-...
+
+![](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Basic%20of%20class%20loading/Screenshot%202021-09-11%20at%202.34.04%20PM.png)
+
 Note: we can't display the same delegation which we could in java 8
-...
-Java11: we can't replace things in the core classes. 
+
+![](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Basic%20of%20class%20loading/Screenshot%202021-09-11%20at%202.35.15%20PM.png)
+
+17. Java11: we can't replace things in the core classes. 
 Java11 has a check that packages aren't split across modules.
 Ex: we had a class in java.lang package will fail because it can be inside only in one module. 
 17. We can't print the URL of the files anymore in java11 as it was not documented before and we used URLClassLoader but not it just Classloader
-...
-18. Use java --list-modules: this command list the modules. It is store in jmod directory.
+
+![](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Basic%20of%20class%20loading/Screenshot%202021-09-11%20at%202.44.19%20PM.png)
+
+19. Use java --list-modules: this command list the modules. It is store in jmod directory.
 19. Use tool called jmod ../bin/jmod MODULE_NAME to print classes inside the module
+
+![](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Basic%20of%20class%20loading/Screenshot%202021-09-11%20at%203.23.27%20PM.png)
