@@ -14,16 +14,27 @@ java -cp classes:lib/helper.jar com.Pluralsight.Main
 11. We have a bootstrap class loader is to load the bootstrap class.
 12. Bootstrap classes are the main classes that make up the java runtime. So it's the bootstrap class loader that loads the class from rj.jar 
 13. We can override the bootstrap class. Type java -X
-14. Basic java console application we will get three classloader: 
-a. Application class loader ACL: Load your classes and any classes loaded form the classpath site: written in java.
-b. Extention class loader ECL: loads from the extension directory : written in Java
-c. Bootstrap class loader BCL: In oracle java VM is written in C. 
-JAVA 8 only: 
-Process: The VM will ask ACL to load a class, and ACL delegates and it will delegate the ECL then delegate the BCL.
-Each class loader will check if it's previous loaded the class and if it has it will return the same class it had cache the class. So in this case we only get one instance of the class in the memory. So the class type for the class is essentially a singletons.
+14. Basic java console application we will get three classloaders: <br>
+ a. Application class loader ACL: Load your classes and any classes loaded from the classpath site: written in java.<br>
+ b. Extention class loader ECL: loads from the extension directory: written in Java<br>
+ c. Bootstrap class loader BCL: In oracle java, VM is written in C. <br>
+JAVA 8 only: <br>
+- Process: The VM will ask ACL to load a class, and ACL delegates, and it will delegate the ECL then delegate the BCL.
+- Each class loader will check if it's previously loaded the class and if it has it will return the same class it had cache the class. So in this case we only get one instance of the class in the memory. So the class type for the class is essentially a singleton.
 ![Delegate classloader](https://github.com/rajatsvits/JAVA-8/blob/master/images/Understanding%20java%20VM%20class%20loading%20and%20reflections/Delegate%20Find%20the%20hierarchy%20in%20classloader.png)
 ...
 ...
 
 15. JAVA 11:  Core classes are store not store in rt.jar instead they are modularised. 
-16. Extention classes are gone instead we have platform classes
+16. Extention classes are gone instead we have platform classes 
+- platform class includes java.complier , java.covar or java.xml.bind package these used be in extension class loader.
+...
+Note: we can't display the same delegation which we could in java 8
+...
+Java11: we can't replace things in the core classes. 
+Java11 has a check that packages aren't split across modules.
+Ex: we had a class in java.lang package will fail because it can be inside only in one module. 
+17. We can't print the URL of the files anymore in java11 as it was not documented before and we used URLClassLoader but not it just Classloader
+...
+18. Use java --list-modules: this command list the modules. It is store in jmod directory.
+19. Use tool called jmod ../bin/jmod MODULE_NAME to print classes inside the module
